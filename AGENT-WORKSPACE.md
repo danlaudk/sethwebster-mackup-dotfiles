@@ -6,7 +6,7 @@
 
 When you start working in this workspace:
 
-1. Read the general guidelines in [AGENTS.md](./AGENTS.md)
+<!-- 1. Read the general guidelines in [AGENTS.md](./AGENTS.md) -->
 2. Read this file for workspace-specific context
 3. Review recent commits to understand current work
 
